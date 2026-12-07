@@ -1,7 +1,7 @@
 {
- "version": "1.0.0",
- "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.0.0/Alivo-Pro-Setup-1.0.0.exe",
- "sha256": "fe7f1cddec8bf6f64d9e8e71356312bc030774c8803700d19f14abd016d57b8d",
- "notes": "Alivo Pro 1.0.0 — rename, welcome (Sir/Madam + name), remove access, auto-update, cleaner page menu.",
- "sig": "bJBg7uqhGb-qxPhCgJNGbaXUp-6CrpaRUF2EMstjNmM_ATVfD4F_oKxmp4CroQMGN4h3yl5IrOJH9jXO9lYwBA"
+ "version": "1.1.0",
+ "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.0/Alivo-Pro-Setup-1.1.0.exe",
+ "sha256": "375a00073484fb795ece65fdf2f36a6eb90b7a600c0edda92af1f12f55e26811",
+ "notes": "",
+ "sig": "GlJ42vdGQABZbp_VkrP8C45WYBFBUyUO5W4kDzTXwUCVbFttS6beV52BCx5tU2iI1lRvj2txgBAPzWNkLw3gDQ"
 }
