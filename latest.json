@@ -1,7 +1,7 @@
 {
- "version": "1.1.1",
- "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.1/Alivo-Pro-Setup-1.1.1.exe",
- "sha256": "f2b512d66a569c2ffb44b6f6073a78f9d3f95e2e34318b0b9537ecb3a8fd042c",
- "notes": "Auto-recovery: agar data file kharab ho to app khud backup se profiles wapas le aata hai. Plus Reset-limit, method fallback, Light/Dark theme, crash-safe posting, resume popup.",
- "sig": "zR4lkhyt86piPLjvZ4isjFtls8gqNjujH61epofZ-vHQTgPeSlQ_NitghEVUWKleAYsMdGdWJNugPPswTKw1Dw"
+ "version": "1.1.2",
+ "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.2/Alivo-Pro-Setup-1.1.2.exe",
+ "sha256": "c88ec1d1490322654ee5b2b2910134b5df16f82bbaf3273ddfca7afbc505c9a1",
+ "notes": "Alivo Pro 1.1.2\n\n- Pages skipped after repeated errors (a logged-out profile, a flaky step) or after running out of files are now RETRIED when you press Start again — instead of being silently counted as 'All done'. Already-posted videos are never re-posted.\n- Clearer finish message: it now tells you how many pages still need attention and that you can press Start again to retry them.",
+ "sig": "Otx2JERpiklrP_GVhskpZVIM0MXRzOGi8LCxpBqLbkMFgY03dyTKso9bPwTw23nxQ7lF49tPm0vjL7dso5OvDw"
 }
