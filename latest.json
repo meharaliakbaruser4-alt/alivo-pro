@@ -1,7 +1,7 @@
 {
- "version": "1.1.3",
- "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.3/Alivo-Pro-Setup-1.1.3.exe",
- "sha256": "8d375c9c00d36bc65d32cd7bc86be4c87ea1129072fedf63acd3fbe6ed3c2a4a",
- "notes": "Alivo Pro 1.1.3\n\n- Safer posting: a video is now MOVED or DELETED only AFTER the post is confirmed live on the page (the app opens the page, reloads and looks for it). If it cannot be confirmed, the file is left exactly where it is — nothing is lost on a guess.\n- Crash / power-cut safe: the in-flight post is saved to disk the moment it is made, so after a shutdown the app re-opens the page on restart, checks whether it published, and then decides — a video is never posted twice and never lost.",
- "sig": "dUYSjAFiudtEoxhMkm0vEcABMHNG0woirYfmPu5uSM18ltVM15kuM4JjYDjQb8YVZDcPqa_Uz_MdFQKCzABMBg"
+ "version": "1.1.4",
+ "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.4/Alivo-Pro-Setup-1.1.4.exe",
+ "sha256": "40825cc9fa478f77d349fb3e8dfaab229c68cd3226e9a7a216e79d85b824cd5d",
+ "notes": "Alivo Pro 1.1.4 — Story posting (har page ka apna story folder; khaali ho to skip; publish ke baad file hat jati hai), 'Hashtags only' caption mode (fixed title + rotating hashtag pool, N per video, list wrap), aur naya Page Analyzer (followers, monetization status, last videos ke views — Business Suite se, bina switching).",
+ "sig": "paTKgSkD6ZXEBZHfhwVvAMMKyB7tRjRnDr88PXHgx-QoVTXkt-Lo_C2NzVbY0Bn3DA_CUJOQrVJbZe8BMJ4WAg"
 }
