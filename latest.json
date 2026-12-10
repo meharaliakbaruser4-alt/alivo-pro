@@ -1,7 +1,7 @@
 {
- "version": "1.1.4",
- "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.4/Alivo-Pro-Setup-1.1.4.exe",
- "sha256": "40825cc9fa478f77d349fb3e8dfaab229c68cd3226e9a7a216e79d85b824cd5d",
- "notes": "Alivo Pro 1.1.4 — Story posting (har page ka apna story folder; khaali ho to skip; publish ke baad file hat jati hai), 'Hashtags only' caption mode (fixed title + rotating hashtag pool, N per video, list wrap), aur naya Page Analyzer (followers, monetization status, last videos ke views — Business Suite se, bina switching).",
- "sig": "paTKgSkD6ZXEBZHfhwVvAMMKyB7tRjRnDr88PXHgx-QoVTXkt-Lo_C2NzVbY0Bn3DA_CUJOQrVJbZe8BMJ4WAg"
+ "version": "1.1.5",
+ "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.5/Alivo-Pro-Setup-1.1.5.exe",
+ "sha256": "4e8d4066814e3f9a7cecfed95278b8b28730d9ff83b9bb39d1a7ea02eb8cda4f",
+ "notes": "Alivo Pro 1.1.5 — Fix: posting ke baad video ab atakti nahi. Move hamesha 'posted' folder mein jati hai; Delete confirm na ho to delete ke bajaye safe Move (un-posted video ghalati se delete na ho); Keep waise hi. Folder clean, kuch gum nahi, double-post nahi.",
+ "sig": "KZ0BJk4IVajHhEtVtgVdjC1io9n64YSNbvgVujvOjB6ycVdO5IScRR6kvfeccas8kuxFBzoapRoIgKWu2xdSDA"
 }
