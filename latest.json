@@ -1,7 +1,7 @@
 {
- "version": "1.1.11",
- "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.11/Alivo-Pro-Setup-1.1.11.exe",
- "sha256": "13ea371617106e7baaab22c1190e815e392ddf8032e9c63c6955f791266c8575",
- "notes": "Alivo Pro 1.1.11 — Move fix: posting ke baad video ab foran 'posted' folder mein jati hai (locked file par clear wajah + retry). Video merge: short clips ko target length tak jod kar ek video post karo (optional). CSV file se captions auto-fetch. Meta AI reporting saaf + AI label posted reel par. Power-cut ke baad khud resume + 'Windows start par khud khule'. Naya Page Analyzer.",
- "sig": "JH84ZnPrIEIBjh2uxMpzUUsd0buod9fOxVVfyGjV9YyucyGM53bMa0C86WXHb6nmxlRfYwkYlnqhEwR41cF2BA"
+ "version": "1.1.13",
+ "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.13/Alivo-Pro-Setup-1.1.13.exe",
+ "sha256": "324bc94b54c32813c59d141a97d2aa1548ec1bc82c2accee9a99245a55c88f83",
+ "notes": "Alivo Pro 1.1.13 — Naya Issues tab (kaun se pages par kya masla + kab; Open/Try now/Clear; theek hote hi khud hat jaye). Fix: FB 'confirm your identity before you can publish' wale page ko ab chup-chaap 'done' nahi kehta — page pause + saaf notification, aur us video ko waste nahi karta (identity confirm ke baad post ho jaye). Global 'Combine short clips — all pages' setting (Settings) + Bulk Edit mein bhi. Isme 1.1.11 ka sab kuch bhi hai.",
+ "sig": "Odehw3yfLFbEw7GMiyjDex1hEvXYZBkv-_yndgCzvpZBkaPWqOETq5UqofhYt5X4CzH_vpghSi0ddOjLkbH_Bw"
 }
