@@ -1,0 +1,13 @@
+{
+ "features": {
+  "B485F8DFED7309E3": {
+   "affiliate": true,
+   "aiCreator": true,
+   "autoDownload": true,
+   "cloudBackup": true,
+   "invites": true,
+   "analyzer": true
+  }
+ },
+ "updated": "2026-12-16T20:35:30.280Z"
+}
