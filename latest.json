@@ -1,7 +1,7 @@
 {
- "version": "1.1.19",
- "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.19/Alivo-Pro-Setup-1.1.19.exe",
- "sha256": "a42cb1d9068d7275d1cbd3e76bfc0f2ef2397009b4938b67b809ba95a4ebccec",
- "notes": "New in this update:\n- Automatic cloud backup: your pages, settings and Facebook logins are backed up to your Google Drive / OneDrive folder on their own, so you never lose your data. See Settings - Automatic cloud backup.\n- Backup & Restore: save everything to one file and bring it all back on a new PC.\n- Followers tab: see every page's followers, sort high/low and filter by range.\n- Overall caption: one title + hashtags for all your default pages at once.\n- Fixes: one page's problem no longer pauses the whole profile; failed pages retry on their own; confirm-identity pages are left alone; Reel upload button fix; power-cut count safety.",
- "sig": "EY8k9tc2ZmktLF3BPmZcZs4Rw51G3mFH0AX2RcD7-MXjpHwgciK_qzGWZVquH1eK61VAHlCCWsr7x2cpIQw8AA"
+ "version": "1.1.20",
+ "url": "https://github.com/meharaliakbaruser4-alt/alivo-pro/releases/download/v1.1.20/Alivo-Pro-Setup-1.1.20.exe",
+ "sha256": "8380ede78b0c1cb2e8dce7755ea964deb25f277bff5ad2b217a66c05e4e94226",
+ "notes": "",
+ "sig": "AOJkMW7k_kHPVgopvpk23Bo31qH3O9VRzN-4ealYNsISNxmUAc3OF_T03z39I8Wo7ZG7gqp479Rp5fTfw3GbDw"
 }
