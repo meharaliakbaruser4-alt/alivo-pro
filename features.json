@@ -15,7 +15,15 @@
    "cloudBackup": true,
    "invites": true,
    "analyzer": true
+  },
+  "ACFAD2ED60C636BA": {
+   "affiliate": false,
+   "aiCreator": true,
+   "autoDownload": true,
+   "cloudBackup": true,
+   "invites": true,
+   "analyzer": true
   }
  },
- "updated": "2026-12-17T10:29:45.435Z"
+ "updated": "2026-12-17T13:16:27.410Z"
 }
