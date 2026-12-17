@@ -18,14 +18,24 @@
   },
   "ACFAD2ED60C636BA": {
    "affiliate": false,
+   "warmup": true,
+   "pageBuilder": true,
    "aiCreator": true,
    "autoDownload": true,
    "cloudBackup": true,
    "invites": true,
-   "analyzer": true,
+   "analyzer": true
+  },
+  "9D9ECC1F78243BB4": {
+   "affiliate": false,
    "warmup": true,
-   "pageBuilder": true
+   "pageBuilder": true,
+   "aiCreator": true,
+   "autoDownload": true,
+   "cloudBackup": true,
+   "invites": true,
+   "analyzer": true
   }
  },
- "updated": "2026-12-17T16:17:12.511Z"
+ "updated": "2026-12-17T16:17:17.950Z"
 }
