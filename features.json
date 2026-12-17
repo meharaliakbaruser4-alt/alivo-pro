@@ -6,7 +6,9 @@
    "autoDownload": true,
    "cloudBackup": true,
    "invites": true,
-   "analyzer": true
+   "analyzer": true,
+   "warmup": true,
+   "pageBuilder": true
   },
   "4E62D324708907F0": {
    "affiliate": false,
@@ -37,5 +39,5 @@
    "analyzer": true
   }
  },
- "updated": "2026-12-17T16:17:26.522Z"
+ "updated": "2026-12-17T16:23:42.041Z"
 }
