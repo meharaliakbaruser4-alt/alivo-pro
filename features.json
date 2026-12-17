@@ -7,7 +7,15 @@
    "cloudBackup": true,
    "invites": true,
    "analyzer": true
+  },
+  "4E62D324708907F0": {
+   "affiliate": false,
+   "aiCreator": false,
+   "autoDownload": false,
+   "cloudBackup": true,
+   "invites": true,
+   "analyzer": true
   }
  },
- "updated": "2026-12-16T20:35:30.280Z"
+ "updated": "2026-12-17T10:29:45.435Z"
 }
