@@ -22,8 +22,10 @@
    "autoDownload": true,
    "cloudBackup": true,
    "invites": true,
-   "analyzer": true
+   "analyzer": true,
+   "warmup": true,
+   "pageBuilder": true
   }
  },
- "updated": "2026-12-17T13:16:27.410Z"
+ "updated": "2026-12-17T16:17:12.511Z"
 }
