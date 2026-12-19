@@ -46,8 +46,9 @@
    "autoDownload": true,
    "cloudBackup": true,
    "invites": true,
-   "analyzer": true
+   "analyzer": true,
+   "series": true
   }
  },
- "updated": "2026-12-19T06:44:26.493Z"
+ "updated": "2026-12-19T15:13:31.115Z"
 }
