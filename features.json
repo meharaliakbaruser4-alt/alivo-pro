@@ -2,13 +2,13 @@
  "features": {
   "B485F8DFED7309E3": {
    "affiliate": true,
+   "warmup": true,
+   "pageBuilder": true,
    "aiCreator": true,
    "autoDownload": true,
    "cloudBackup": true,
    "invites": true,
-   "analyzer": true,
-   "warmup": true,
-   "pageBuilder": true
+   "analyzer": true
   },
   "4E62D324708907F0": {
    "affiliate": false,
@@ -37,7 +37,17 @@
    "cloudBackup": true,
    "invites": true,
    "analyzer": true
+  },
+  "C2DF67AD87CCF1E6": {
+   "affiliate": true,
+   "warmup": true,
+   "pageBuilder": true,
+   "aiCreator": true,
+   "autoDownload": true,
+   "cloudBackup": true,
+   "invites": true,
+   "analyzer": true
   }
  },
- "updated": "2026-12-17T16:23:42.041Z"
+ "updated": "2026-12-19T06:44:26.493Z"
 }
