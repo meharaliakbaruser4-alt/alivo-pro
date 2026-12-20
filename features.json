@@ -12,11 +12,14 @@
   },
   "4E62D324708907F0": {
    "affiliate": false,
-   "aiCreator": false,
-   "autoDownload": false,
+   "aiCreator": true,
+   "autoDownload": true,
    "cloudBackup": true,
    "invites": true,
-   "analyzer": true
+   "analyzer": true,
+   "warmup": true,
+   "pageBuilder": true,
+   "series": false
   },
   "ACFAD2ED60C636BA": {
    "affiliate": false,
@@ -42,13 +45,13 @@
    "affiliate": true,
    "warmup": true,
    "pageBuilder": true,
+   "series": true,
    "aiCreator": true,
    "autoDownload": true,
    "cloudBackup": true,
    "invites": true,
-   "analyzer": true,
-   "series": true
+   "analyzer": true
   }
  },
- "updated": "2026-12-19T15:13:31.115Z"
+ "updated": "2026-12-20T15:26:49.122Z"
 }
